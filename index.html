@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaperPress PDF — Browser-Based PDF Converter &amp; Document Suite</title>
+    <meta
+      name="description"
+      content="Convert, merge, split, compress, preview, watermark, and secure PDF files directly in your browser with PaperPress PDF. Supports English and Hindi text."
+    />
+    <meta property="og:title" content="PaperPress PDF — Browser-Based PDF Converter & Document Suite" />
+    <meta
+      property="og:description"
+      content="16 privacy-first PDF tools running locally in your browser with optional Supabase conversion history sync."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-red-600/15 selection:text-red-700 dark:selection:text-red-300">
+    <div id="root">
+      <div
+        id="app-boot-loader"
+        style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;text-align:center;"
+      >
+        <div style="max-width:420px;width:100%;">
+          <div style="width:40px;height:40px;margin:0 auto 16px;border-radius:10px;background:#dc2626;color:#ffffff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;">P</div>
+          <p id="app-boot-title" style="margin:0 0 6px;font-size:16px;font-weight:600;">Loading PaperPress PDF...</p>
+          <p id="app-boot-subtitle" style="margin:0;font-size:13px;color:#475569;">Initializing browser document tools</p>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <div style="padding:24px;text-align:center;font-family:system-ui,sans-serif;background:#fef2f2;color:#991b1b;">
+        JavaScript is required to run PaperPress PDF tools in your browser. Please enable JavaScript and reload.
+      </div>
+    </noscript>
+    <script>
+      (function () {
+        window.__PAPERPRESS_MOUNTED__ = false;
+        setTimeout(function () {
+          if (!window.__PAPERPRESS_MOUNTED__) {
+            var title = document.getElementById('app-boot-title');
+            var sub = document.getElementById('app-boot-subtitle');
+            if (title && sub) {
+              title.textContent = 'Still loading PaperPress PDF?';
+              sub.textContent = 'If the page does not open, refresh your browser or verify all dist/assets files were uploaded to htdocs.';
+            }
+          }
+        }, 12000);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

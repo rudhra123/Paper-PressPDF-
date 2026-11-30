@@ -1,0 +1,8 @@
+{
+  "name": "PaperPress PDF",
+  "description": "Browser-based PDF converter and document suite with 16 privacy-first tools, Hindi and English support, and optional Supabase account sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
